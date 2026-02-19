@@ -1,0 +1,1 @@
+O Selection Sort teve melhor desempenho porque, mesmo fazendo praticamente o mesmo número de comparações que o Bubble Sort, realiza muito menos trocas. Como cada troca envolve mais operações e custa mais tempo, essa redução faz diferença no tempo final, principalmente quando o tamanho do vetor aumenta.
